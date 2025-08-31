@@ -1,0 +1,9 @@
+faiss-gpu
+kagglehub
+Pillow
+tqdm
+tensorflow
+numpy
+pandas
+matplotlib
+scikit-learn
